@@ -1,0 +1,57 @@
+{
+  "n_galaxies": 149,
+  "n_points": 3152,
+  "mcmc_steps": 2500,
+  "cusp_core": {
+    "best_model_counts": {
+      "Burkert": 79,
+      "ISO": 47,
+      "NFW": 23
+    },
+    "frac_prefer_burkert_over_nfw": 0.7114093959731543,
+    "frac_strongly_prefer_burkert_dbic_gt_6": 0.38926174496644295,
+    "frac_strongly_prefer_nfw_dbic_lt_-6": 0.1342281879194631,
+    "frac_strongly_prefer_iso_over_nfw": 0.4161073825503356,
+    "median_chi2_red": {
+      "Burkert": 0.7329009649037611,
+      "ISO": 0.7012054625452612,
+      "NFW": 1.5494072680834654
+    },
+    "frac_chi2_red_lt_2": {
+      "Burkert": 0.785234899328859,
+      "ISO": 0.7516778523489933,
+      "NFW": 0.5637583892617449
+    },
+    "median_delta_bic_nfw_minus_burkert_vflat_lt_100": 7.555615083250645,
+    "median_delta_bic_nfw_minus_burkert_vflat_gt_150": 1.131826959798595
+  },
+  "halo_scaling": {
+    "burkert_log_rho0_r0_Msun_pc2_median": 2.2127179199689166,
+    "burkert_log_rho0_r0_scatter_dex": 0.47495853565554813,
+    "burkert_n_galaxies_chi2red_lt_3": 127,
+    "donato2009_reference": "log(rho0 r0) = 2.15 +/- 0.2 Msun/pc^2"
+  },
+  "rar": {
+    "n_points": 2688,
+    "n_galaxies": 143,
+    "g_dagger_1e-10_m_s2": 1.1690114865121488,
+    "g_dagger_err": 0.018017415423773834,
+    "intrinsic_scatter_dex": 0.12314307516430181,
+    "intrinsic_scatter_err": 0.0018788103866658119,
+    "observed_rms_scatter_dex": 0.1326383933947467,
+    "reference_lelli2017": "g_dagger = 1.20 +/- 0.02 (stat) +/- 0.24 (sys) e-10 m/s^2; observed scatter 0.13 dex"
+  },
+  "btfr": {
+    "n_galaxies": 123,
+    "slope": 3.8363306061363973,
+    "slope_err": 0.08461047397106243,
+    "log_mass_at_100_kms": 9.698235684044025,
+    "log_mass_at_100_kms_err": 0.021752637596582344,
+    "orthogonal_intrinsic_scatter_dex": 0.034834045902704044,
+    "orthogonal_scatter_err": 0.005073056918469979,
+    "vertical_scatter_fit_slope": 3.6187146917624338,
+    "vertical_scatter_fit_slope_err": 0.08490775175097723,
+    "reference_lelli2019": "slope 3.85 +/- 0.09 with V_flat (SPARC), orthogonal intrinsic scatter ~0.03 dex"
+  },
+  "runtime_s": 42.7510941028595
+}
