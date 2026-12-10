@@ -1,0 +1,21 @@
+{
+  "n_galaxies": 149,
+  "with_cm_prior": {
+    "frac_cored_preferred": 0.7718120805369127,
+    "frac_cored_strong_gt_6": 0.5167785234899329,
+    "frac_nfw_strong_lt_-6": 0.14093959731543623,
+    "median_delta_vflat_lt_100": 12.724802423563828,
+    "median_delta_vflat_gt_150": 4.605194473959223,
+    "n_c_below_2": 3,
+    "n_at_lower_bound_c_1": 1
+  },
+  "free_concentration": {
+    "frac_cored_preferred": 0.6912751677852349,
+    "frac_cored_strong_gt_6": 0.3825503355704698,
+    "frac_nfw_strong_lt_-6": 0.174496644295302,
+    "median_delta_vflat_lt_100": 8.469259679436409,
+    "median_delta_vflat_gt_150": 0.605657258624273,
+    "n_c_below_2": 43,
+    "n_at_lower_bound_c_1": 33
+  }
+}

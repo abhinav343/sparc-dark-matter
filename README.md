@@ -24,8 +24,14 @@ Tully–Fisher relation.
 | Baryonic Tully–Fisher slope (orthogonal scatter) | **3.83 ± 0.08** | 3.85 ± 0.09 (Lelli et al. 2019) |
 
 The headline numbers are reproduced to within the quoted uncertainties of the published analyses,
-which validates the pipeline; the cusp–core comparison across all three halo families is the
-main new piece of work.
+which validates the pipeline. The per-galaxy halo fits follow the approach of Li et al. (2020), who
+compare a larger set of halo models on the same data.
+
+**Robustness to the NFW prior.** In the main fits NFW carries a concentration prior that the cored halos
+do not have. Refitting by penalised least squares with identical nuisance priors
+(`scripts/check_concentration_prior.py`), cored halos are preferred in **69%** of galaxies when the NFW
+concentration is free and in **77%** when it has the prior. With free concentration the preference
+vanishes in massive galaxies (median Δ = 0.6 for V<sub>flat</sub> > 150 km/s) but not in dwarfs (8.5).
 
 ## What is done, and how
 
@@ -71,6 +77,7 @@ orthogonal to the relation, as in the SPARC papers. With vertical scatter the sl
 pip install -r requirements-dev.txt
 pytest -q                               # unit tests: halo profiles vs numerical integration, synthetic recovery
 python scripts/run_analysis.py          # ~1 h on 4 cores; fits are cached in results/
+python scripts/check_concentration_prior.py   # robustness of the cored-halo preference
 ```
 
 The SPARC data files are included in `data/` (public, from astroweb.cwru.edu/SPARC).
@@ -92,7 +99,8 @@ tests/                    analytic and synthetic-data tests
 * Halo models are fitted independently per galaxy. A hierarchical model would share information on
   Υ and c across the population.
 * NFW fits use the ΛCDM concentration prior on purpose, because that is the cosmological prediction
-  being tested. Freeing c improves some NFW fits but gives unphysical concentrations.
+  being tested. With free c, 43 of 149 galaxies prefer c < 2 (33 sit at the lower bound c = 1), far below
+  what ΛCDM halos of these masses should have.
 * Non-circular motions and pressure support are not modelled. These matter most in the inner regions
   of dwarfs, where the cusp–core difference is largest.
 
